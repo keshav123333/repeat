@@ -7,3 +7,4 @@ app.mount("/reports",StaticFiles(directory="reports"), name="reports")
 async def upload(target: str=Form(...), file: UploadFile = File(...)):
     df=pd.read_csv(file.file)
     models=select_model(df,target)
+````
